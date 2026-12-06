@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05 18:01 EST",
-  "generated_at_iso": "2026-12-05T18:01:03.371222-05:00",
+  "generated_at": "2026-12-06 18:01 EST",
+  "generated_at_iso": "2026-12-06T18:01:43.815247-05:00",
   "generation_status": "success",
-  "regime": "MIXED",
-  "confidence": 51,
-  "summary": "Markets are exhibiting a strong risk-off sentiment, with major indices declining and volatility increasing. Technology sectors are particularly weak, while defensive sectors show some resilience. Event risk is low for most major companies, with the exception of AVGO and COST reporting earnings soon. Overall, a cautious stance is warranted given the current market environment.",
+  "regime": "RISK_OFF",
+  "confidence": 58,
+  "summary": "Markets are exhibiting a strong risk-off sentiment, with major indices declining and volatility increasing. Technology sectors are particularly weak, while defensive sectors show some resilience. Event risk is elevated for a few specific names approaching earnings. Investors should prioritize capital preservation and monitor for potential shifts in market leadership.",
   "bullish": [
     "JNJ",
     "LLY",
@@ -14,10 +14,10 @@
   ],
   "bearish": [
     "NVDA",
-    "MSFT",
     "AMD",
-    "TSLA",
-    "NFLX"
+    "MSFT",
+    "SPY",
+    "QQQ"
   ],
   "ticker": [
     {
@@ -164,8 +164,8 @@
   "macro": {
     "source": "FRED",
     "status": "OK",
-    "fed_funds_rate": null,
-    "fed_funds_date": null,
+    "fed_funds_rate": 3.88,
+    "fed_funds_date": "2026-11-01",
     "cpi_value": 337.476,
     "cpi_date": "2026-10-01",
     "cpi_yoy": 4.08,
@@ -179,14 +179,12 @@
     "treasury_2y_date": "2026-12-03",
     "yield_curve_spread": 0.22,
     "yield_curve_state": "FLAT",
-    "interest_rate_trend": "RISING",
+    "interest_rate_trend": "STABLE",
     "inflation_trend": "REACCELERATING",
-    "macro_regime": "RESTRICTIVE_POLICY",
-    "macro_risk_score": 75,
-    "errors": {
-      "FEDFUNDS": "502 Server Error: Bad Gateway for url: https://api.stlouisfed.org/fred/series/observations?series_id=FEDFUNDS&api_key=REDACTED&file_type=json&sort_order=desc&limit=24"
-    },
-    "summary": "Macro regime is RESTRICTIVE_POLICY. Inflation trend is REACCELERATING, interest rate trend is RISING, and the yield curve is FLAT with a 10Y-2Y spread of 0.22%."
+    "macro_regime": "MIXED",
+    "macro_risk_score": 65,
+    "errors": {},
+    "summary": "Macro regime is MIXED. Inflation trend is REACCELERATING, interest rate trend is STABLE, and the yield curve is FLAT with a 10Y-2Y spread of 0.22%."
   },
   "top_opportunities": [
     {
