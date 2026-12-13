@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-12 18:01 EST",
-  "generated_at_iso": "2026-12-12T18:01:49.578893-05:00",
+  "generated_at": "2026-12-13 18:01 EST",
+  "generated_at_iso": "2026-12-13T18:01:56.034288-05:00",
   "generation_status": "success",
   "regime": "RISK_OFF",
   "confidence": 36,
-  "summary": "The market exhibits mixed signals, with technology leading gains but broader indices showing weakness. Volatility has decreased, and treasury yields are down, suggesting a cautious risk appetite. Significant event risk is concentrated around Oracle's upcoming earnings. Overall, the technical picture is deteriorating, with many large-cap tech names showing weak momentum and below key moving averages, despite some strong individual performers.",
+  "summary": "The market shows mixed signals, with technology leading gains while other sectors lag. Volatility has decreased, and treasury yields are down, suggesting a cautious risk-on environment. However, broad market indices are below key moving averages, indicating underlying weakness. Event risk is low for most major companies, but Oracle (ORCL) has high event risk due to an imminent earnings report. Focus remains on technology, but broader participation is lacking.",
   "bullish": [
     "META",
-    "SHOP.TO"
+    "AAPL"
   ],
   "bearish": [
     "NVDA",
     "MSFT",
-    "AMD",
+    "SPY",
     "GOOGL",
-    "SPY"
+    "QQQ"
   ],
   "ticker": [
     {
