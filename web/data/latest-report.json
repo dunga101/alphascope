@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18 18:01 EST",
-  "generated_at_iso": "2026-12-18T18:01:45.036870-05:00",
+  "generated_at": "2026-12-19 18:02 EST",
+  "generated_at_iso": "2026-12-19T18:02:36.842987-05:00",
   "generation_status": "success",
   "regime": "MIXED",
-  "confidence": 50,
-  "summary": "Markets showed broad strength with technology and consumer discretionary leading gains, while volatility subsided. Treasury yields were stable. Despite positive price action, some key technology names are showing weakening technical trends, suggesting a potential divergence. Event risk from upcoming earnings is currently low. Overall, the regime leans constructive but requires monitoring for technical deterioration in leading sectors.",
+  "confidence": 46,
+  "summary": "Markets showed broad strength with major indices and several sectors advancing, supported by a declining VIX. However, underlying technicals reveal some divergence, with key indices like the S&P 500 and Nasdaq 100 exhibiting bearish trends despite recent gains. While technology and consumer discretionary sectors led, defensive sectors showed modest gains. Event risk from earnings is currently low for most monitored names. Attention should be paid to the technical-fundamental disconnect and potential for continued volatility.",
   "bullish": [
     "QQQ",
     "SPY",
@@ -12,14 +12,13 @@
   ],
   "bearish": [
     "MSFT",
-    "UNH",
-    "PFE"
+    "NVDA"
   ],
   "ticker": [
     {
       "symbol": "SPY",
-      "price": "$727.33",
-      "change": "+1.47%"
+      "price": "$727.39",
+      "change": "+1.48%"
     },
     {
       "symbol": "AAPL",
