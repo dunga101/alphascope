@@ -1,18 +1,21 @@
 {
-  "generated_at": "2026-12-19 18:02 EST",
-  "generated_at_iso": "2026-12-19T18:02:36.842987-05:00",
+  "generated_at": "2026-12-20 18:01 EST",
+  "generated_at_iso": "2026-12-20T18:01:10.924380-05:00",
   "generation_status": "success",
   "regime": "MIXED",
-  "confidence": 46,
-  "summary": "Markets showed broad strength with major indices and several sectors advancing, supported by a declining VIX. However, underlying technicals reveal some divergence, with key indices like the S&P 500 and Nasdaq 100 exhibiting bearish trends despite recent gains. While technology and consumer discretionary sectors led, defensive sectors showed modest gains. Event risk from earnings is currently low for most monitored names. Attention should be paid to the technical-fundamental disconnect and potential for continued volatility.",
+  "confidence": 45,
+  "summary": "The market is exhibiting a risk-on sentiment with broad index gains and declining volatility. However, underlying breadth is mixed, with some sectors showing strong leadership while others lag. Technology and Communication Services are leading, while Healthcare and Utilities are weaker. Event risk is currently low due to distant earnings dates. Several technology names show strong technicals but mixed fundamental profiles, warranting observation. Caution is advised due to the mixed breadth and potential for technical/fundamental divergence.",
   "bullish": [
-    "QQQ",
-    "SPY",
-    "GOOGL"
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMD",
+    "AVGO"
   ],
   "bearish": [
     "MSFT",
-    "NVDA"
+    "UNH",
+    "PFE"
   ],
   "ticker": [
     {
