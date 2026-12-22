@@ -1,159 +1,160 @@
 {
-  "generated_at": "2026-12-21 18:01 EST",
-  "generated_at_iso": "2026-12-21T18:01:45.198363-05:00",
+  "generated_at": "2026-12-22 18:01 EST",
+  "generated_at_iso": "2026-12-22T18:01:54.551377-05:00",
   "generation_status": "success",
-  "regime": "MIXED",
-  "confidence": 37,
-  "summary": "The market is exhibiting mixed signals, with broad indices showing modest gains but underlying breadth and momentum suggesting caution. Technology sectors are leading, while consumer staples and utilities are underperforming. Event risk is currently low due to distant earnings dates. Focus remains on high-quality names with resilient fundamentals, as the overall market sentiment is neutral to slightly risk-off.",
+  "regime": "RISK_OFF",
+  "confidence": 45,
+  "summary": "Markets are exhibiting a risk-off sentiment, with broad indices showing weakness and volatility increasing. Technology sectors are under pressure, while energy and defensive sectors show relative strength. Participation is low, indicating a lack of broad conviction. Event risk from upcoming earnings is currently low, but caution is advised due to the prevailing risk-off environment and mixed technical signals.",
   "bullish": [
-    "META",
-    "GOOGL"
+    "AMZN"
   ],
   "bearish": [
-    "MSFT",
     "NVDA",
-    "SPY"
+    "MSFT",
+    "SPY",
+    "QQQ",
+    "AMD"
   ],
   "ticker": [
     {
       "symbol": "SPY",
-      "price": "$731.48",
-      "change": "+0.56%"
+      "price": "$728.7",
+      "change": "-0.38%"
     },
     {
       "symbol": "AAPL",
-      "price": "$342.01",
-      "change": "+1.26%"
+      "price": "$341.54",
+      "change": "-0.14%"
     },
     {
       "symbol": "MSFT",
-      "price": "$458.76",
-      "change": "+1.46%"
+      "price": "$458.91",
+      "change": "+0.03%"
     },
     {
       "symbol": "NVDA",
-      "price": "$141.44",
-      "change": "+0.16%"
+      "price": "$134.93",
+      "change": "-4.60%"
     },
     {
       "symbol": "AMD",
-      "price": "$504.94",
-      "change": "-1.54%"
+      "price": "$475.64",
+      "change": "-5.80%"
     },
     {
       "symbol": "CSCO",
-      "price": "$131.5",
-      "change": "+0.40%"
+      "price": "$130.62",
+      "change": "-0.67%"
     },
     {
       "symbol": "META",
-      "price": "$722.49",
-      "change": "+1.41%"
+      "price": "$732.04",
+      "change": "+1.32%"
     },
     {
       "symbol": "AMZN",
-      "price": "$269.62",
-      "change": "+1.98%"
+      "price": "$272.83",
+      "change": "+1.19%"
     },
     {
       "symbol": "GOOGL",
-      "price": "$290.16",
-      "change": "+2.72%"
+      "price": "$289.92",
+      "change": "-0.08%"
     },
     {
       "symbol": "TSLA",
-      "price": "$391.54",
-      "change": "-0.46%"
+      "price": "$392.16",
+      "change": "+0.16%"
     },
     {
       "symbol": "NFLX",
-      "price": "$63.07",
-      "change": "+2.50%"
+      "price": "$63.2",
+      "change": "+0.21%"
     },
     {
       "symbol": "PLTR",
-      "price": "$207.04",
-      "change": "+1.36%"
+      "price": "$205.75",
+      "change": "-0.62%"
     },
     {
       "symbol": "JPM",
-      "price": "$305.93",
-      "change": "+0.56%"
+      "price": "$307.5",
+      "change": "+0.51%"
     },
     {
       "symbol": "BAC",
-      "price": "$46.9",
-      "change": "+0.73%"
+      "price": "$46.53",
+      "change": "-0.79%"
     },
     {
       "symbol": "GS",
-      "price": "$820.7",
-      "change": "-0.27%"
+      "price": "$811.48",
+      "change": "-1.12%"
     },
     {
       "symbol": "V",
-      "price": "$432.7",
-      "change": "+1.05%"
+      "price": "$438.72",
+      "change": "+1.39%"
     },
     {
       "symbol": "JNJ",
-      "price": "$254.43",
-      "change": "+0.13%"
+      "price": "$254.42",
+      "change": "-0.00%"
     },
     {
       "symbol": "ABBV",
-      "price": "$287.33",
-      "change": "+0.76%"
+      "price": "$288.17",
+      "change": "+0.29%"
     },
     {
       "symbol": "UNH",
-      "price": "$348.73",
-      "change": "+0.42%"
+      "price": "$344.11",
+      "change": "-1.32%"
     },
     {
       "symbol": "PFE",
-      "price": "$26.11",
-      "change": "+1.24%"
+      "price": "$26.27",
+      "change": "+0.61%"
     },
     {
       "symbol": "KO",
-      "price": "$92.78",
-      "change": "-0.64%"
+      "price": "$93.28",
+      "change": "+0.54%"
     },
     {
       "symbol": "PEP",
-      "price": "$136.83",
-      "change": "-1.82%"
+      "price": "$139.21",
+      "change": "+1.74%"
     },
     {
       "symbol": "COST",
-      "price": "$1030.56",
-      "change": "-1.00%"
+      "price": "$1047.7",
+      "change": "+1.66%"
     },
     {
       "symbol": "WMT",
-      "price": "$121.66",
-      "change": "-0.10%"
+      "price": "$122.94",
+      "change": "+1.05%"
     },
     {
       "symbol": "XOM",
-      "price": "$155.9",
-      "change": "+1.03%"
+      "price": "$158.7",
+      "change": "+1.80%"
     },
     {
       "symbol": "CVX",
-      "price": "$204.29",
-      "change": "+1.85%"
+      "price": "$208.34",
+      "change": "+1.98%"
     },
     {
       "symbol": "LMT",
-      "price": "$609.81",
-      "change": "+1.44%"
+      "price": "$614.74",
+      "change": "+0.81%"
     },
     {
       "symbol": "GE",
-      "price": "$349.22",
-      "change": "+2.88%"
+      "price": "$347.91",
+      "change": "-0.38%"
     }
   ],
   "macro": {
@@ -161,25 +162,27 @@
     "status": "OK",
     "fed_funds_rate": 3.88,
     "fed_funds_date": "2026-11-01",
-    "cpi_value": 337.196,
-    "cpi_date": "2026-11-01",
-    "cpi_yoy": 3.73,
-    "cpi_3m_annualized": 3.72,
+    "cpi_value": null,
+    "cpi_date": null,
+    "cpi_yoy": null,
+    "cpi_3m_annualized": null,
     "unemployment_rate": 4.0,
     "unemployment_date": "2026-11-01",
     "unemployment_trend": "STABLE",
-    "treasury_10y": 4.98,
-    "treasury_10y_date": "2026-12-18",
-    "treasury_2y": 4.81,
-    "treasury_2y_date": "2026-12-18",
-    "yield_curve_spread": 0.17,
+    "treasury_10y": 5.02,
+    "treasury_10y_date": "2026-12-21",
+    "treasury_2y": 4.86,
+    "treasury_2y_date": "2026-12-21",
+    "yield_curve_spread": 0.16,
     "yield_curve_state": "FLAT",
     "interest_rate_trend": "STABLE",
-    "inflation_trend": "COOLING",
-    "macro_regime": "MIXED",
-    "macro_risk_score": 50,
-    "errors": {},
-    "summary": "Macro regime is MIXED. Inflation trend is COOLING, interest rate trend is STABLE, and the yield curve is FLAT with a 10Y-2Y spread of 0.17%."
+    "inflation_trend": "UNKNOWN",
+    "macro_regime": "UNKNOWN",
+    "macro_risk_score": 35,
+    "errors": {
+      "CPIAUCSL": "500 Server Error: Internal Server Error for url: https://api.stlouisfed.org/fred/series/observations?series_id=CPIAUCSL&api_key=REDACTED&file_type=json&sort_order=desc&limit=36"
+    },
+    "summary": "Macro regime is UNKNOWN. Inflation trend is UNKNOWN, interest rate trend is STABLE, and the yield curve is FLAT with a 10Y-2Y spread of 0.16%."
   },
   "top_opportunities": [
     {
@@ -187,8 +190,8 @@
       "symbol": "BAC",
       "company": "Bank of America Corporation",
       "sector": "Financial Services",
-      "current_price": 46.9,
-      "dividend_yield": 0.02558635,
+      "current_price": 46.53,
+      "dividend_yield": 0.02578981,
       "buy_score": 79.05,
       "recommendation": "Buy",
       "data_status": "COMPLETE",
@@ -197,12 +200,12 @@
     },
     {
       "rank": 2,
-      "symbol": "CVX",
-      "company": "Chevron Corporation",
-      "sector": "Energy",
-      "current_price": 204.29,
-      "dividend_yield": 0.03485242,
-      "buy_score": 78.0,
+      "symbol": "META",
+      "company": "Meta Platforms, Inc.",
+      "sector": "Communication Services",
+      "current_price": 732.04,
+      "dividend_yield": 0.0028687,
+      "buy_score": 76.5,
       "recommendation": "Buy",
       "data_status": "COMPLETE",
       "data_quality_label": "Complete",
@@ -210,11 +213,11 @@
     },
     {
       "rank": 3,
-      "symbol": "META",
-      "company": "Meta Platforms, Inc.",
-      "sector": "Communication Services",
-      "current_price": 722.49,
-      "dividend_yield": 0.00290661,
+      "symbol": "MSFT",
+      "company": "Microsoft Corporation",
+      "sector": "Technology",
+      "current_price": 458.91,
+      "dividend_yield": 0.00808437,
       "buy_score": 76.5,
       "recommendation": "Buy",
       "data_status": "COMPLETE",
@@ -223,12 +226,12 @@
     },
     {
       "rank": 4,
-      "symbol": "MSFT",
-      "company": "Microsoft Corporation",
-      "sector": "Technology",
-      "current_price": 458.76,
-      "dividend_yield": 0.00808702,
-      "buy_score": 76.5,
+      "symbol": "PEP",
+      "company": "PepsiCo, Inc.",
+      "sector": "Consumer Defensive",
+      "current_price": 139.21,
+      "dividend_yield": 0.04211264,
+      "buy_score": 75.6,
       "recommendation": "Buy",
       "data_status": "COMPLETE",
       "data_quality_label": "Complete",
@@ -236,12 +239,12 @@
     },
     {
       "rank": 5,
-      "symbol": "PEP",
-      "company": "PepsiCo, Inc.",
-      "sector": "Consumer Defensive",
-      "current_price": 136.83,
-      "dividend_yield": 0.04284514,
-      "buy_score": 75.6,
+      "symbol": "CRM",
+      "company": "Salesforce, Inc.",
+      "sector": "Technology",
+      "current_price": 157.66,
+      "dividend_yield": 0.0111,
+      "buy_score": 75.3,
       "recommendation": "Buy",
       "data_status": "COMPLETE",
       "data_quality_label": "Complete",
