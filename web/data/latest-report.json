@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24 18:01 EST",
-  "generated_at_iso": "2026-12-24T18:01:37.189310-05:00",
+  "generated_at": "2026-12-25 18:01 EST",
+  "generated_at_iso": "2026-12-25T18:01:54.079671-05:00",
   "generation_status": "success",
   "regime": "MIXED",
-  "confidence": 38,
-  "summary": "Markets showed broad strength with major indices and most sectors advancing, supported by declining volatility. However, underlying technical trends for key indices like SPY and QQQ are showing bearish signals (SMA20 < SMA50), indicating potential divergence. While many large-cap tech names exhibit strong fundamentals, their technicals are mixed. Event risk from upcoming earnings is currently low, but this could change. Caution is advised due to the mixed technical signals and potential for a shift in market sentiment.",
+  "confidence": 33,
+  "summary": "Markets are showing broad strength with major indices and most sectors advancing, accompanied by a declining VIX, suggesting a risk-on sentiment. However, underlying technical signals indicate a mixed picture with some names showing overheated conditions and others exhibiting bearish trends despite positive price action. Fundamental data for many large-cap tech and financial names remains robust, but attention should be paid to potential divergences and the limited participation observed in some technical signals.",
   "bullish": [
     "AMZN",
     "TSLA",
     "META",
-    "SHOP.TO",
-    "SPY"
+    "SPY",
+    "QQQ"
   ],
   "bearish": [
     "NVDA",
@@ -168,9 +168,9 @@
     "cpi_date": "2026-11-01",
     "cpi_yoy": 3.73,
     "cpi_3m_annualized": 3.72,
-    "unemployment_rate": null,
-    "unemployment_date": null,
-    "unemployment_trend": "UNKNOWN",
+    "unemployment_rate": 4.0,
+    "unemployment_date": "2026-11-01",
+    "unemployment_trend": "STABLE",
     "treasury_10y": 5.02,
     "treasury_10y_date": "2026-12-22",
     "treasury_2y": 4.85,
@@ -179,12 +179,10 @@
     "yield_curve_state": "FLAT",
     "interest_rate_trend": "STABLE",
     "inflation_trend": "COOLING",
-    "macro_regime": "UNKNOWN",
-    "macro_risk_score": 35,
-    "errors": {
-      "UNRATE": "500 Server Error: Internal Server Error for url: https://api.stlouisfed.org/fred/series/observations?series_id=UNRATE&api_key=REDACTED&file_type=json&sort_order=desc&limit=24"
-    },
-    "summary": "Macro regime is UNKNOWN. Inflation trend is COOLING, interest rate trend is STABLE, and the yield curve is FLAT with a 10Y-2Y spread of 0.17%."
+    "macro_regime": "MIXED",
+    "macro_risk_score": 50,
+    "errors": {},
+    "summary": "Macro regime is MIXED. Inflation trend is COOLING, interest rate trend is STABLE, and the yield curve is FLAT with a 10Y-2Y spread of 0.17%."
   },
   "top_opportunities": [
     {
@@ -193,7 +191,7 @@
       "company": "Bank of America Corporation",
       "sector": "Financial Services",
       "current_price": 47.45,
-      "dividend_yield": 0.02559181,
+      "dividend_yield": 0.02528978,
       "buy_score": 79.05,
       "recommendation": "Buy",
       "data_status": "COMPLETE",
@@ -206,7 +204,7 @@
       "company": "Meta Platforms, Inc.",
       "sector": "Communication Services",
       "current_price": 736.89,
-      "dividend_yield": 0.00287585,
+      "dividend_yield": 0.00284981,
       "buy_score": 76.5,
       "recommendation": "Buy",
       "data_status": "COMPLETE",
@@ -219,7 +217,7 @@
       "company": "Microsoft Corporation",
       "sector": "Technology",
       "current_price": 466.63,
-      "dividend_yield": 0.00806154,
+      "dividend_yield": 0.00795062,
       "buy_score": 76.5,
       "recommendation": "Buy",
       "data_status": "COMPLETE",
@@ -232,7 +230,7 @@
       "company": "PepsiCo, Inc.",
       "sector": "Consumer Defensive",
       "current_price": 141.93,
-      "dividend_yield": 0.04196492,
+      "dividend_yield": 0.04130557,
       "buy_score": 75.6,
       "recommendation": "Buy",
       "data_status": "COMPLETE",
@@ -245,7 +243,7 @@
       "company": "Salesforce, Inc.",
       "sector": "Technology",
       "current_price": 157.66,
-      "dividend_yield": 0.0111,
+      "dividend_yield": 0.011200000000000002,
       "buy_score": 75.3,
       "recommendation": "Buy",
       "data_status": "COMPLETE",
