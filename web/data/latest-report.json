@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26 18:01 EST",
-  "generated_at_iso": "2026-12-26T18:01:14.252212-05:00",
+  "generated_at": "2026-12-27 18:02 EST",
+  "generated_at_iso": "2026-12-27T18:02:00.591253-05:00",
   "generation_status": "success",
   "regime": "MIXED",
-  "confidence": 33,
-  "summary": "Markets showed broad-based strength with major indices and most sectors advancing, alongside a declining VIX, suggesting a risk-on sentiment. However, confidence remains low due to mixed technical signals and a lack of strong breadth participation. While some technology and consumer cyclical names exhibit strong technicals, underlying trends for broader indices like the SPY and QQQ are showing bearish divergences. Event risk is currently low with earnings dates far out, but this could change rapidly. Focus remains on quality and resilience.",
+  "confidence": 17,
+  "summary": "Markets showed broad strength with major indices and most sectors advancing. However, underlying technical signals suggest a mixed picture, with some key indices exhibiting bearish trends despite short-term gains. Volatility remains subdued. While broad participation is present, a lack of strong conviction and potential for overheating in certain names warrant a cautious approach. Event risk is currently low due to distant earnings dates.",
   "bullish": [
     "AMZN",
     "TSLA",
@@ -242,7 +242,7 @@
       "symbol": "CRM",
       "company": "Salesforce, Inc.",
       "sector": "Technology",
-      "current_price": 157.66,
+      "current_price": 156.67,
       "dividend_yield": 0.011200000000000002,
       "buy_score": 75.3,
       "recommendation": "Buy",
